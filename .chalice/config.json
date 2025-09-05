@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "app_name": "chatbot-weather-api-chalice",
+  "stages": {
+    "dev": {
+      "api_gateway_stage": "api"
+    }
+  }
+}
